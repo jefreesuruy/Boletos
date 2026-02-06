@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "evento": "UFC 450",
+        "descripcion": "Evento de peleas de artes marciales mixtas en vivo",
+        "precio": "550",
+        "imagen": "https:\/\/images-cdn.ubuy.co.id\/63f28ce3b1803178d1258b32-pyramid-america-official-ufc-229-khabib.jpg",
+        "estado": "activo"
+    },
+    {
+        "id": "2",
+        "evento": "Formula 1",
+        "descripcion": "Evento final de carreas de autos formula 1.",
+        "precio": "350",
+        "imagen": "https:\/\/i.pinimg.com\/564x\/04\/98\/ae\/0498ae0efa269050ec9256cfd96b9860.jpg",
+        "estado": "activo"
+    },
+    {
+        "id": "4",
+        "evento": "Ultra Music Festival",
+        "descripcion": "Evento de musica con djs internacionales.",
+        "precio": "1200",
+        "imagen": "https:\/\/i.pinimg.com\/736x\/9c\/5f\/79\/9c5f790ff51ceed7aea2de10635d552f.jpg",
+        "estado": "Activo"
+    },
+    {
+        "id": "5",
+        "evento": "Minecraft Movie",
+        "descripcion": "Pelicula en pantalla gigante, con actores invitados.",
+        "precio": "175",
+        "imagen": "https:\/\/i.ebayimg.com\/thumbs\/images\/g\/fA0AAOSwPixn-Yfn\/s-l1200.jpg",
+        "estado": "Activo"
+    },
+    {
+        "id": "6",
+        "evento": "Expo Anime",
+        "descripcion": "Convivencia y exposicion de cosplay invitados youtubers y streamers.",
+        "precio": "150",
+        "imagen": "https:\/\/img.freepik.com\/vector-premium\/diseno-colorido-cartel-festival-anime_150972-1774.jpg",
+        "estado": "Activo"
+    }
+]

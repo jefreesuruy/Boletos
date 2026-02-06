@@ -1,0 +1,37 @@
+[
+    {
+        "id": "1",
+        "usuario": "admin",
+        "correo": "admin@boletos.com",
+        "password": "12345",
+        "rol": "admin"
+    },
+    {
+        "id": "2",
+        "usuario": "user",
+        "correo": "user@boletos.com",
+        "password": "12345",
+        "rol": "user"
+    },
+    {
+        "id": "3",
+        "usuario": "visitante",
+        "correo": "visitante@boletos.com",
+        "password": "12345",
+        "rol": "visitante"
+    },
+    {
+        "id": "4",
+        "usuario": "martina",
+        "correo": "martina@gmail.com",
+        "password": "12345",
+        "rol": "visitante"
+    },
+    {
+        "id": "6",
+        "usuario": "jefree",
+        "correo": "jefreesuruy@gmail.com",
+        "password": "12345",
+        "rol": "visitante"
+    }
+]
